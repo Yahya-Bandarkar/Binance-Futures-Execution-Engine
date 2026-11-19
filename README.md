@@ -14,6 +14,7 @@ A Python CLI application for executing Market and Limit orders on Binance Future
 * 💰 Profit & Loss (P&L) Tracking
 * 🔒 Binance Futures Testnet Supports
 * 📊 Order Status Tracking
+* 🔁 Trade History Tracking
 
 
 
