@@ -15,7 +15,7 @@ A Python CLI application for executing Market and Limit orders on Binance Future
 * 🔒 Binance Futures Testnet Supports
 * 📊 Order Status Tracking
 * 🔁 Trade History Tracking
-* 🛑 Stop-Loss & Take-Profit Orders
+* 🛑 Stop-Loss & Take-Profit Order
 
 
 
